@@ -121,14 +121,14 @@ jobs:
 
       - name: Setup new Node.js (internal)
         if: ${{ !inputs.__external-call }}
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: pnpm
           node-version-file: .nvmrc
 
       - name: Setup new Node.js (external)
         if: inputs.__external-call
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: ${{ inputs.manager }}
           node-version: ${{ inputs.node-version }}
